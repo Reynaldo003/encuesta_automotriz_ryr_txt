@@ -1,20 +1,11 @@
 export const asesores = [
-  "Valeria Zilli Durante",
-  "Geovani Nava Diaz",
-  "Aura Marlizeth Fernandez Lopez",
-  "Bianca Isabel Chavez Alarcon",
-  "Erendira Santos Coyotzi",
-  "Irene Del Carmen Guiza Lopez",
-  "Marcos Raul Diaz Ramos",
-  "Mario Alberto Lopez Ramos",
-  "Marisol Lagunes Gonzalez",
-  "Nallely Hernandez Garcia",
-  "Octavio Bruno Gonzalez",
-  "Rogelio Vazquez Sanchez",
-  "Ruben Alberto Tosquy Adriano",
-  "Saja Azzam Mohammad Jamous",
-  "Sandra Luz Prieto Perez",
-  "Yamil Misael Rodriguez Aguilar",
+  "Sheyla Navarro Contreras",
+  "Jose Alfredo Barranca Reyes",
+  "Adrian Galvez Roldan",
+  "Malu Vanvollehoven",
+  "Marelly Tenorio Salinas",
+  "Elia Arano Reyes",
+  "Jorge Luis Alamillo Rodriguez",
 ];
 
 export const motivos = [
